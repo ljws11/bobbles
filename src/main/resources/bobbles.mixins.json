@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "me.ljws11.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"renderer.GameRendererAccessor",
+		"renderer.MixinGameRenderer",
+		"screen.MixinGameOptionsScreen"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
